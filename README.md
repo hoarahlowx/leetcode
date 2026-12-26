@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/hoarahlowx/leetcode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/hoarahlowx/leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/hoarahlowx/leetcode/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/hoarahlowx/leetcode/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/hoarahlowx/leetcode/tree/master/0343-integer-break) |
 | [0812-largest-triangle-area](https://github.com/hoarahlowx/leetcode/tree/master/0812-largest-triangle-area) |
 | [1486-xor-operation-in-an-array](https://github.com/hoarahlowx/leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/hoarahlowx/leetcode/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/hoarahlowx/leetcode/tree/master/2396-strictly-palindromic-number) |
 ## Prefix Sum
 |  |
