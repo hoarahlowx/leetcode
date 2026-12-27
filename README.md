@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/hoarahlowx/leetcode/tree/master/0035-search-insert-position) |
 | [0136-single-number](https://github.com/hoarahlowx/leetcode/tree/master/0136-single-number) |
 | [0228-summary-ranges](https://github.com/hoarahlowx/leetcode/tree/master/0228-summary-ranges) |
+| [0643-maximum-average-subarray-i](https://github.com/hoarahlowx/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/hoarahlowx/leetcode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0812-largest-triangle-area](https://github.com/hoarahlowx/leetcode/tree/master/0812-largest-triangle-area) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/hoarahlowx/leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/hoarahlowx/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/hoarahlowx/leetcode/tree/master/0643-maximum-average-subarray-i) |
 ## Merge Sort
 |  |
 | ------- |
